@@ -92,7 +92,7 @@ export const site = {
   },
   contact: {
     heading: '연락처',
-    email: 'kuni0526@gmail.com',
+    email: 'kunji0526@gmail.com',
     github: 'https://github.com/BatteryGj',
     copiedLabel: '복사했어요',
     copyLabel: '복사',
